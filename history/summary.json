@@ -12,7 +12,7 @@
     "uptimeYear": "98.89%",
     "time": 587,
     "timeDay": 393,
-    "timeWeek": 511,
+    "timeWeek": 540,
     "timeMonth": 529,
     "timeYear": 587,
     "dailyMinutesDown": {
@@ -46,7 +46,7 @@
     "uptimeYear": "99.16%",
     "time": 1776,
     "timeDay": 765,
-    "timeWeek": 926,
+    "timeWeek": 934,
     "timeMonth": 1355,
     "timeYear": 1776,
     "dailyMinutesDown": {
@@ -71,7 +71,7 @@
     "uptimeYear": "99.19%",
     "time": 2498,
     "timeDay": 1701,
-    "timeWeek": 2047,
+    "timeWeek": 2091,
     "timeMonth": 2254,
     "timeYear": 2498,
     "dailyMinutesDown": {
@@ -87,17 +87,17 @@
     "url": "https://newholmecottage.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/newholmecottage.co.uk.ico",
     "slug": "new-holme-cottage",
-    "status": "down",
-    "uptime": "98.77%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.77%",
-    "time": 1685,
-    "timeDay": 2566,
-    "timeWeek": 2125,
-    "timeMonth": 1428,
-    "timeYear": 1685,
+    "status": "up",
+    "uptime": "98.63%",
+    "uptimeDay": "60.15%",
+    "uptimeWeek": "94.31%",
+    "uptimeMonth": "98.69%",
+    "uptimeYear": "98.63%",
+    "time": 1681,
+    "timeDay": 1639,
+    "timeWeek": 1851,
+    "timeMonth": 1405,
+    "timeYear": 1681,
     "dailyMinutesDown": {
       "2026-03-20": 1332,
       "2026-03-19": 1440,
@@ -106,7 +106,7 @@
       "2026-07-20": 228,
       "2026-08-18": 161,
       "2026-10-11": 692,
-      "2026-12-21": 0
+      "2026-12-21": 574
     }
   }
 ]
