@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/pilue.co.uk.ico",
     "slug": "pilue",
     "status": "up",
-    "uptime": "98.88%",
+    "uptime": "98.89%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.88%",
+    "uptimeYear": "98.89%",
     "time": 587,
     "timeDay": 393,
     "timeWeek": 511,
@@ -87,12 +87,12 @@
     "url": "https://newholmecottage.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/newholmecottage.co.uk.ico",
     "slug": "new-holme-cottage",
-    "status": "up",
-    "uptime": "98.76%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "98.77%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.76%",
+    "uptimeYear": "98.77%",
     "time": 1685,
     "timeDay": 2566,
     "timeWeek": 2125,
@@ -105,7 +105,8 @@
       "2026-07-21": 830,
       "2026-07-20": 228,
       "2026-08-18": 161,
-      "2026-10-11": 692
+      "2026-10-11": 692,
+      "2026-12-21": 0
     }
   }
 ]
